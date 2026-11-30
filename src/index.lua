@@ -1,0 +1,2 @@
+-- thread-mark — minimal Lua helper module
+-- Author: @moreauvaultx
